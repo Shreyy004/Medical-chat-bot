@@ -1,0 +1,11 @@
+pypdf
+langchain
+langchain-community
+torch
+accelerate
+bitsandbytes
+transformers==4.38.2
+sentence-transformers
+faiss-cpu
+keras==2.11
+tf-keras
